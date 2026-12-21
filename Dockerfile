@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.25.0 AS swagger_builder
+FROM docker.io/alpine:3.25.1 AS swagger_builder
 
 WORKDIR /swagger
 RUN apk add --no-cache git && \
